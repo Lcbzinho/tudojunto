@@ -11,6 +11,13 @@ Aplicação Node.js com Docker e PostgreSQL
 ## Como executar
 
 ```bash
+# Clonar o repositório
+git clone https://github.com/Lcbzinho/tudojunto.git
+cd tudojunto
+
+# Copiar arquivo de ambiente (opcional)
+cp .env.example .env
+
 # Subir os containers
 docker-compose up -d
 
@@ -19,6 +26,9 @@ docker-compose logs -f
 
 # Parar os containers
 docker-compose down
+
+# Parar e remover volumes
+docker-compose down -v
 ```
 
 ## Endpoints
